@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kartu Nama Digital</title>
+
+  <!-- Google Font (opsional, bisa dihapus jika offline) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="avatar">
+        <img src="https://media.licdn.com/dms/image/v2/D5603AQHQKXRppjVqTw/profile-displayphoto-shrink_200_200/B56ZbHdT3TH4AY-/0/1747103072214?e=1762387200&v=beta&t=AY44MAbJe7vj-XoEeoJ7iSRK8z0wz4KleuE59lmBZfQ" alt="Foto Rafarel Haidar Yastaqi">
+      </div>
+
+      <div class="meta">
+        <h1 class="name">Rafarel Haidar Yastaqi</h1>
+        <p class="title">Data Analyst & Data Scientist</p>
+      </div>
+    </header>
+
+    <section class="contact">
+      <a href="mailto:ristina@example.com" class="contact-item">
+        <!-- mail icon -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16v16H4z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <span>rafahaidar958@gmail.com</span>
+      </a>
+
+      <a href="tel:+621234567890" class="contact-item">
+        <!-- phone icon -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92V21a1 1 0 0 1-1.11 1 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2 3.11 1 1 0 0 1 3 2h4.09a1 1 0 0 1 1 .75c.12.72.36 1.43.69 2.08a1 1 0 0 1-.24 1.09L7.7 8.7a14 14 0 0 0 6 6l1.78-1.86a1 1 0 0 1 1.09-.24c.65.33 1.36.57 2.08.69a1 1 0 0 1 .75 1V21z"></path>
+        </svg>
+        <span>+62 857-3271-9625</span>
+      </a>
+
+      <div class="contact-item">
+        <!-- location icon -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Solo, Indonesia</span>
+      </div>
+    </section>
+
+    <section class="social">
+      <a class="chip" href="https://rafarel.framer.website/" title="Website">
+        <!-- globe -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M2 12h20"></path>
+          <path d="M12 2a15 15 0 0 0 0 20"></path>
+        </svg>
+        portfolio.Rafarel.dev
+      </a>
+
+      <a class="chip" href="https://www.linkedin.com/in/rafa-haidar-70b934361/" title="LinkedIn">
+        <!-- linkedin -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v6h-4v-12h4v2"></path>
+          <rect x="2" y="8" width="4" height="12"></rect>
+          <circle cx="4" cy="4" r="2"></circle>
+        </svg>
+        linkedin.com/in/Rafarel
+      </a>
+
+      <a class="chip" href="https://www.instagram.com/re_ed_15/" title="Dribbble">
+        <!-- dribbble-like -->
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M4.93 19.07a16 16 0 0 1 14.14 0"></path>
+          <path d="M3.5 8.5a15.75 15.75 0 0 1 17 7"></path>
+        </svg>
+        instagram.com/Rafarel
+      </a>
+    </section>
+  </main>
+
+  <script>
+    // small helper: copy email on click
+    document.querySelectorAll('.contact-item[href^="mailto:"]').forEach(el=>{
+      el.addEventListener('click', e=>{
+        // let mail = el.getAttribute('href').replace('mailto:','');
+        // navigator.clipboard.writeText(mail); // optional: copy to clipboard
+        // just allow default mailto
+      });
+    });
+  </script>
+</body>
+</html>
